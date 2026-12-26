@@ -5,57 +5,208 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nikhil | Web Developer & Landing Page Specialist</title>
   <style>
-    :root { --bg: #0b1120; --card: #131c31; --text: #f8fafc; --muted: #94a3b8; --accent: #22c55e; }
+    :root {
+      --bg: #0b1120;
+      --card: #131c31;
+      --card-2: #192540;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #22c55e;
+      --border: #263554;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    .container { max-width: 900px; margin: 0 auto; padding: 48px 20px; }
-    .badge { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(34,197,94,0.14); color: #86efac; font-size: 14px; font-weight: 600; }
-    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 16px 0 12px; }
-    p.lead { color: var(--muted); font-size: 1.05rem; max-width: 680px; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
-    .btn { padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; display: inline-block; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 40px 20px 72px; }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.15);
+      color: #86efac;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    h1 { font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.15; margin: 14px 0 12px; }
+    h2 { font-size: 1.45rem; margin: 44px 0 14px; }
+    p.lead { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .btn {
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
     .btn-primary { background: var(--accent); color: #052e16; }
-    .btn-secondary { border: 1px solid #334155; color: var(--text); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 36px; }
-    .card { background: var(--card); border: 1px solid #1e293b; border-radius: 14px; padding: 20px; }
-    .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-    .demo-box { margin-top: 36px; background: var(--card); border: 1px dashed #334155; border-radius: 14px; padding: 22px; }
+    .btn-secondary { background: transparent; border: 1px solid var(--border); color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tab.active { background: var(--accent); color: #052e16; border-color: var(--accent); }
+    .preview-box {
+      background: var(--card-2);
+      border: 1px dashed #3b527d;
+      border-radius: 14px;
+      padding: 22px;
+    }
+    label { display: block; font-size: 0.9rem; color: var(--muted); margin-bottom: 6px; }
+    select, input, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #0d1526;
+      color: var(--text);
+      margin-bottom: 14px;
+      font-family: inherit;
+    }
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+    }
+    summary { cursor: pointer; font-weight: 700; }
+    .muted { color: var(--muted); font-size: 0.94rem; }
   </style>
 </head>
 <body>
   <main class="container">
-    <span class="badge">Available for Freelance Projects</span>
+    <span class="badge">Available for Freelance &amp; Demo Builds</span>
     <h1>Nikhil — Fast, mobile-first websites jo leads laati hain</h1>
     <p class="lead">
-      Main coaching institutes, gyms, local businesses aur creators ke liye clean landing pages banata hoon — taaki visitors aasani se WhatsApp inquiry aur bookings karein.
+      Coaching institutes, gyms, local businesses aur creators ke liye clean landing pages — taaki visitors aasani se WhatsApp inquiry aur bookings karein.
     </p>
     <div class="actions">
-      <a class="btn btn-primary" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nikhil%2C%20mujhe%20website%20ke%20baare%20mein%20baat%20karni%20hai." target="_blank">WhatsApp Par Baat Karein</a>
+      <a class="btn btn-primary" href="#estimator">Instant Quote &amp; Brief</a>
       <a class="btn btn-secondary" href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn Profile</a>
     </div>
 
-    <section class="grid" aria-label="Services">
-      <article class="card">
-        <h3>Business Landing Page</h3>
-        <p>Services, trust proof, FAQs aur direct WhatsApp lead button ke saath single-page site.</p>
-      </article>
-      <article class="card">
-        <h3>Mobile & Speed Fix</h3>
-        <p>Purani ya slow website ko phones par fast, readable aur conversion-ready banana.</p>
-      </article>
-      <article class="card">
-        <h3>Free Demo First</h3>
-        <p>Pehle ek rough layout dekhein; direction pasand aaye tabhi final build shuru karein.</p>
-      </article>
-    </section>
+    <h2>1. Interactive Demo Switcher</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab active" onclick="showDemo('coaching', this)">Coaching Institute</button>
+      <button class="tab" onclick="showDemo('gym', this)">Gym / Fitness</button>
+      <button class="tab" onclick="showDemo('affiliate', this)">Affiliate Picks</button>
+    </div>
+    <div id="demoBox" class="preview-box">
+      <h3 style="margin-top:0;">Coaching Academy Landing Page</h3>
+      <p class="muted">Batches, faculty highlights, student results aur direct WhatsApp counseling form.</p>
+      <p><strong>Focus:</strong> Admission inquiries &amp; demo class bookings.</p>
+    </div>
 
-    <section class="demo-box">
-      <h3 style="margin-top:0;">Sample Demo Ideas (Next Build)</h3>
-      <p style="margin:0; color:var(--muted);">
-        1. <strong>Coaching / Academy Page</strong> (batches, fees inquiry, results) · 2. <strong>Gym / Fitness Studio</strong> (trial pass form, timings) · 3. <strong>Affiliate Comparison Card</strong> (side-by-side product picks).
-      </p>
-    </section>
+    <h2>2. Services</h2>
+    <div class="grid">
+      <div class="card"><h3>Business Landing Page</h3><p class="muted">Single-page site with services, trust proof, FAQs aur CTA.</p></div>
+      <div class="card"><h3>Mobile &amp; Speed Fix</h3><p class="muted">Slow ya broken pages ko fast aur readable banana.</p></div>
+      <div class="card"><h3>Free Demo First</h3><p class="muted">Pehle rough layout dekhein; direction pasand aaye tabhi build.</p></div>
+    </div>
+
+    <h2 id="estimator">3. Project Estimator &amp; Direct WhatsApp Brief</h2>
+    <div class="card">
+      <div class="grid">
+        <div>
+          <label for="projectType">Project Type</label>
+          <select id="projectType" onchange="calcQuote()">
+            <option value="landing" data-price="3500">Landing Page (₹3,500 est.)</option>
+            <option value="redesign" data-price="2500">Mobile / Speed Redesign (₹2,500 est.)</option>
+            <option value="affiliate" data-price="4500">Affiliate / Review Page (₹4,500 est.)</option>
+          </select>
+        </div>
+        <div>
+          <label for="delivery">Delivery Speed</label>
+          <select id="delivery" onchange="calcQuote()">
+            <option value="normal" data-add="0">Standard (3–5 days)</option>
+            <option value="fast" data-add="1500">Priority (48 hrs, +₹1,500)</option>
+          </select>
+        </div>
+      </div>
+      <label for="clientName">Aapka Naam / Business</label>
+      <input id="clientName" type="text" placeholder="e.g., Sharma Classes" oninput="calcQuote()" />
+      <p id="quoteOutput"><strong>Estimated Range:</strong> ₹3,500 – ₹5,000</p>
+      <a id="waLink" class="btn btn-primary" href="#" target="_blank">Send Brief on WhatsApp</a>
+    </div>
+
+    <h2>4. Recommended / Affiliate Slot</h2>
+    <div class="grid">
+      <div class="card"><h3>Free Hosting</h3><p class="muted">GitHub Pages / Netlify — ₹0 shuruati cost ke liye best.</p></div>
+      <div class="card"><h3>Affiliate Slot</h3><p class="muted">Yahan aap apne approved Amazon / EarnKaro product cards add kar sakte hain.</p></div>
+    </div>
+
+    <h2>5. FAQ</h2>
+    <details>
+      <summary>Kya pehle demo dekhne ka charge lagta hai?</summary>
+      <p class="muted">Nahi, initial rough layout/direction free hota hai.</p>
+    </details>
+    <details>
+      <summary>Website live hone mein kitna time lagta hai?</summary>
+      <p class="muted">Single-page landing site aam taur par 2–5 din mein ready ho jaati hai.</p>
+    </details>
   </main>
+
+  <script>
+    const demos = {
+      coaching: {
+        title: "Coaching Academy Landing Page",
+        desc: "Batches, faculty highlights, student results aur direct WhatsApp counseling form.",
+        focus: "Admission inquiries & demo class bookings."
+      },
+      gym: {
+        title: "Gym & Fitness Studio Page",
+        desc: "Timings, trainer plans, transformation cards aur free trial pass button.",
+        focus: "Walk-in trials & monthly memberships."
+      },
+      affiliate: {
+        title: "Affiliate Comparison Page",
+        desc: "Side-by-side specs, pros/cons table aur tracked buy buttons.",
+        focus: "Higher click-through & commission conversions."
+      }
+    };
+
+    function showDemo(key, el) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      const d = demos[key];
+      document.getElementById('demoBox').innerHTML =
+        `<h3 style="margin-top:0;">${d.title}</h3><p class="muted">${d.desc}</p><p><strong>Focus:</strong> ${d.focus}</p>`;
+    }
+
+    function calcQuote() {
+      const pSel = document.getElementById('projectType');
+      const dSel = document.getElementById('delivery');
+      const base = Number(pSel.options[pSel.selectedIndex].dataset.price);
+      const add = Number(dSel.options[dSel.selectedIndex].dataset.add);
+      const total = base + add;
+      const name = document.getElementById('clientName').value.trim() || "Client";
+      const label = pSel.options[pSel.selectedIndex].text;
+      document.getElementById('quoteOutput').innerHTML =
+        `<strong>Estimated Range:</strong> ₹${total.toLocaleString('en-IN')} – ₹${(total + 1500).toLocaleString('en-IN')}`;
+      const msg = encodeURIComponent(`Hi Nikhil, main ${name} hoon. Mujhe ${label} (${dSel.options[dSel.selectedIndex].text}) ke baare mein baat karni hai.`);
+      document.getElementById('waLink').href = `https://wa.me/91XXXXXXXXXX?text=${msg}`;
+    }
+    calcQuote();
+  </script>
 </body>
 </html>
